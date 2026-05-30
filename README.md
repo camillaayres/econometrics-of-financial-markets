@@ -11,7 +11,7 @@ Submitted: March 2026
 
 This project applies a suite of multivariate time series and volatility models to daily and high-frequency financial data spanning 2000–2025. The four questions each tackle a distinct econometric problem relevant to quantitative finance and risk management.
 
-The full write-up is in [`main/SMM271_Group1_report.pdf`](main/SMM271_Group1_report.pdf).
+The full write-up is in [`main/SMM271_Group1_report.pdf`]
 
 ---
 
